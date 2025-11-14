@@ -1,0 +1,26 @@
+:root {
+    --lk-primary: #0d6efd;
+    --lk-dark: #0b1f33;
+    --lk-light: #f8f9fb;
+}
+
+body {
+    background-color: var(--lk-light);
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #0b1f33, #0d6efd);
+    color: #fff;
+}
+
+.vehicle-card img {
+    transition: transform 0.2s ease;
+}
+
+.vehicle-card:hover img {
+    transform: scale(1.02);
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
